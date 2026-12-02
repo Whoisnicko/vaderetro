@@ -37,3 +37,6 @@ Whisper Small Q8 default, Tiny fallback/selector, actual model in logs. Local CP
 
 ## v0.6.2
 Guided microphone calibration, adaptive threshold and conservative phonetic equivalence. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.3
+Persistent per-device calibration profiles, manual recalibration, effective dBFS threshold and shared sensitivity adjustment. [Jugar](https://vaderetro.nickuz.workers.dev/).

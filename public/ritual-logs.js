@@ -5,7 +5,7 @@ let current=null,archive=[],audio=new Map(),serial=0,persisted=true;
 try{const value=JSON.parse(localStorage.getItem(KEY)||"[]");if(Array.isArray(value))archive=value.filter(x=>x&&Array.isArray(x.attempts)).slice(0,MAX_SESSIONS)}catch{persisted=false}
 const $=id=>document.getElementById(id);
 function save(){try{localStorage.setItem(KEY,JSON.stringify(archive.slice(0,MAX_SESSIONS)));persisted=true}catch{persisted=false}}
-function start(mode,recordAudio,info={}){current={schema:1,version:"0.6.2",id:Date.now().toString(36)+"-"+(++serial),startedAt:new Date().toISOString(),finishedAt:null,mode,language:"spanish",model:info.model||null,audioOptIn:!!recordAudio,environment:info,outcome:"running",attempts:[]};audio.clear();archive=[current,...archive].slice(0,MAX_SESSIONS);save();render();return current.id}
+function start(mode,recordAudio,info={}){current={schema:1,version:"0.6.3",id:Date.now().toString(36)+"-"+(++serial),startedAt:new Date().toISOString(),finishedAt:null,mode,language:"spanish",model:info.model||null,audioOptIn:!!recordAudio,environment:info,outcome:"running",attempts:[]};audio.clear();archive=[current,...archive].slice(0,MAX_SESSIONS);save();render();return current.id}
 function open(expected,info={}){if(!current||current.outcome!=="running"||current.attempts.length>=MAX_ATTEMPTS)return null;const id=current.id+"-"+(current.attempts.length+1);current.attempts.push({id,expected,startedAt:new Date().toISOString(),transcript:null,status:"pending",...info});save();return id}
 function get(id){return current?.attempts.find(a=>a.id===id)}
 function complete(id,fields){const a=get(id);if(!a||a.status!=="pending")return false;Object.assign(a,fields,{finishedAt:new Date().toISOString()});save();return true}

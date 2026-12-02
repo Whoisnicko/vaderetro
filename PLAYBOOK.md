@@ -55,3 +55,6 @@ Open https://vaderetro.nickuz.workers.dev/ and Ctrl+F5. Confirm 0.6.1, keep Smal
 
 ## v0.6.2 — Ritual de iniciación
 https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Calibrar micrófono; seguir silencio, susurro, voz natural y firme (sin gritar). Repetir si ruido/saturación. Esperar LISTO; probar voz baja y fuerte, frases correctas e incorrectas. Exportar JSON + audio opt-in. Campos environment.calibration, audioMetrics.activeSeconds/threshold/gain y matchRule. La calibración no ajusta ganancia física del SO. Drive pendiente.
+
+## v0.6.3 — Per-device profiles
+https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Activar micrófono → first calibration → verify profile saved. Finish or reload, activate again: perfil recuperado without four stages. Change device: known profile reused, unknown device calibrates once. Recalibrar on demand; cancel preserves saved profile. Test slider and threshold marker; export JSON shows calibrationSource, calibrationSaved, effective threshold. Browser storage scoped to site/browser, private mode or clearing data may remove profile. Drive pending.
