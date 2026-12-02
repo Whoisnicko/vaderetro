@@ -40,7 +40,7 @@ s.fillStyle=ART.shadow;s.beginPath();s.ellipse(64,98,43,87,0,0,Math.PI*2);s.fill
 s.fillStyle=ART.eyes;for(const x of [51,77]){s.beginPath();s.arc(x,34,6,0,Math.PI*2);s.fill()}
 const depths=new Float32Array(W);function ray(a){let dx=Math.cos(a),dy=Math.sin(a),mx=Math.floor(p.x),my=Math.floor(p.y),sx=dx<0?-1:1,sy=dy<0?-1:1,ddx=Math.abs(1/(dx||1e-8)),ddy=Math.abs(1/(dy||1e-8)),tx=(dx<0?p.x-mx:mx+1-p.x)*ddx,ty=(dy<0?p.y-my:my+1-p.y)*ddy,d=0,side=0;for(let i=0;i<40;i++){if(tx<ty){d=tx;tx+=ddx;mx+=sx;side=0}else{d=ty;ty+=ddy;my+=sy;side=1}if(solid(mx+.5,my+.5))break}let u=side?p.x+dx*d:p.y+dy*d;return {d,side,u:u-Math.floor(u),cell:mx+","+my}}
 function polygon(points,fill,stroke=null,width=1){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}}
-function drawRitualBook(){if(bookRaise<.015)return;ctx.save();ctx.translate(W/2,H+38-bookRaise*118);ctx.scale(1.05+bookRaise*.10,1.05+bookRaise*.10);
+function drawRitualBook(){if(bookRaise<.015)return;ctx.save();ctx.translate(W/2,H+38-bookRaise*178);ctx.scale(1.05+bookRaise*.10,1.05+bookRaise*.10);
  polygon([[-112,-37],[0,-12],[112,-37],[120,48],[0,69],[-120,48]],ART.cover,ART.ring,2);
  polygon([[-104,-28],[-6,-5],[-6,58],[-111,40]],ART.page);
  polygon([[6,-5],[104,-28],[111,40],[6,58]],ART.page);
