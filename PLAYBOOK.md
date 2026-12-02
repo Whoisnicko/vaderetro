@@ -1,4 +1,4 @@
-# Playbook — Ultima Oratio v0.2
+# Playbook — Vade Retro!
 ## Windows
 1. Extraer el ZIP completo.
 2. Ejecutar INICIAR.bat (requiere Python 3 disponible como py o python). Mantener la consola abierta. Abre una pestaña en localhost:8765, 8766 o 8767.
@@ -27,3 +27,6 @@ Drive: documentación incluida localmente; publicación pendiente.
 3. Seleccionar ritual, pulsar Recitar, decirlo y pulsar Terminar. La vista preliminar es provisional; el resultado final compara toda la grabación.
 4. Probar frase correcta, una omitida, una cambiada, una extra y ruido/silencio. Comparar con reproducción local; exportar JSON para el próximo ajuste. No confundir error del motor con error de pronunciación.
 5. Apagar micrófono o volver al juego. El combate continúa con volumen; no hay obligación de usar el modelo.
+
+## v0.4 — HUD en inicio
+Abrir URL HTTPS habitual y recargar Ctrl+F5. Ver VADE RETRO! / PROTOTIPO 0.4. Pulsar Permitir / probar micrófono. Tras calibrar, esperar ESCUCHANDO; decir Vade retro, Satana! y hacer una pausa. Ver texto real y coincidencias encima del escenario. Español: probar La luz protege mi camino. Pausar/reiniciar texto según necesidad. Iniciar partida: HUD desaparece y combate por volumen conserva su entrada. URL de Cloudflare aún no verificada.

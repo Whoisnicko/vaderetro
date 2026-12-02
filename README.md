@@ -1,4 +1,4 @@
-# Vade Retro / Ultima Oratio
+# Vade Retro!
 
 v0.2 — prototipo de terror 2.5D controlado por voz. Juego estático en `public/index.html`; no necesita compilación. El micrófono se procesa localmente y detecta volumen sostenido, no palabras.
 
@@ -10,3 +10,6 @@ Workers: `npx wrangler deploy` (configuración incluida). Pages: framework None,
 
 ## v0.3 Voice Lab
 Acceso desde el menú o `/voice-lab.html`. Reconocimiento local experimental de latín; el combate sigue usando volumen. Ver PLAYBOOK.md.
+
+## v0.4 Live Voice HUD
+Transcripción automática local desde el menú al activar el micrófono. Modelo experimental, pausa/reinicio, comparación con frase de prueba. El juego sigue usando volumen.
