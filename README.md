@@ -28,3 +28,6 @@ Push-to-talk con ESPACIO, libro animado, audio completo y normalizado, reconocim
 
 ## v0.5.1 Minimal Ritual
 Official user-reference art direction for playtest: flat perspective, black silhouette/red eyes, geometric book, gold repulsion rings, clean HUD and three illustrated tutorial cards. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6
+Spanish short-phrase playtest, three-failure phrase rotation, exact textual recognition and exportable session logs (optional audio, local only). [Jugar](https://vaderetro.nickuz.workers.dev/).

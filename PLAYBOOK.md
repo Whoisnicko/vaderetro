@@ -46,3 +46,6 @@ https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Menú: permitir micrófono, es
 
 ## v0.5.1 — Minimal Ritual art playtest
 https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Check PROTOTIPO 0.5.1. Menu shows three tutorial panels. Enter no-mic mode to validate presentation, walk/turn, hold Space (book appears), release after charging (two gold rings and retreat), HUD updates; then test microphone and transcriptions as in 0.5. Check resizing and fullscreen. No change to combat or ASR logic. Drive pending.
+
+## v0.6 — Registro de voz
+Abrir https://vaderetro.nickuz.workers.dev/, Ctrl+F5. Activar mic y esperar LISTO. Marcar Guardar audio original si deseás compartir muestras (opt-in). Jugar en español: mantener Espacio, leer, soltar; criatura espera análisis. Probar correcta, frase incorrecta tres veces, silencio, salida. Al finalizar o salir, Registro de partidas: editar notas si lo realmente dicho difiere, exportar JSON o JSON + audio. Adjuntar archivo en el chat para análisis. No se suben logs a GitHub o Cloudflare automáticamente. El audio opt-in desaparece al recargar/iniciar otra partida; textos guardados localmente. Modo volumen anterior y teclado disponibles. Drive pendiente.
