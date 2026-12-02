@@ -40,3 +40,6 @@ Actualizar Workers desde main con npx wrangler deploy. Debe incluir main src/wor
 ## v0.4.3 — Responsive
 Jugar: https://vaderetro.nickuz.workers.dev/
 Recargar Ctrl+F5. Probar redimensionar ventana, pantalla completa, menú apilado y regreso desde la partida. Verificar proporción 16:9 y que botones/diagnóstico sean accesibles. Despliegue HTTP por verificar.
+
+## v0.5 — Push-to-talk
+https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Menú: permitir micrófono, esperar LISTO, mantener botón de recitación, leer, soltar. Ver texto original, métricas y reproducción; diagnóstico continuo opcional. Partida: mantener ESPACIO, observar libro elevado, recitar y soltar; la defensa sigue dependiendo de volumen, no del texto. Whisper muestra qué entendió al terminar, sin escuchar continuamente. Probar conversaciones sin tecla (sin transcripción/repulsión), pérdida de foco, frases con pausa, dos intentos y modo sin mic. Modelo Tiny conservado. Drive pendiente.

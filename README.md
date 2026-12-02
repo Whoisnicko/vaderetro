@@ -22,3 +22,6 @@ Worker Cloudflare entrega archivos de Whisper desde mismo dominio mediante strea
 
 ## v0.4.3
 Escalado responsive de menú, escenario y HUD; pantalla completa. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.5
+Push-to-talk con ESPACIO, libro animado, audio completo y normalizado, reconocimiento local bajo demanda. Diagnóstico continuo opcional. [Jugar](https://vaderetro.nickuz.workers.dev/)
