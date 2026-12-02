@@ -52,3 +52,6 @@ Abrir https://vaderetro.nickuz.workers.dev/, Ctrl+F5. Activar mic y esperar LIST
 
 ## v0.6.1 — Small
 Open https://vaderetro.nickuz.workers.dev/ and Ctrl+F5. Confirm 0.6.1, keep Small selected, activate mic, wait LISTO and verify Modelo activo: whisper-small (not RESPALDO). First download ~249 MB plus runtime. Test the same six phrases and export JSON + audio if desired. Compare acceptance and inference time against v0.6 baseline 5/15 and ~0.99 s mean. Tiny can be selected before playing, or falls back visibly if Small fails. Record requested and actual model. No changes to calibration or matching yet. Drive pending.
+
+## v0.6.2 — Ritual de iniciación
+https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Calibrar micrófono; seguir silencio, susurro, voz natural y firme (sin gritar). Repetir si ruido/saturación. Esperar LISTO; probar voz baja y fuerte, frases correctas e incorrectas. Exportar JSON + audio opt-in. Campos environment.calibration, audioMetrics.activeSeconds/threshold/gain y matchRule. La calibración no ajusta ganancia física del SO. Drive pendiente.

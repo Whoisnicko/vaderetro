@@ -34,3 +34,6 @@ Spanish short-phrase playtest, three-failure phrase rotation, exact textual reco
 
 ## v0.6.1
 Whisper Small Q8 default, Tiny fallback/selector, actual model in logs. Local CPU inference. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.2
+Guided microphone calibration, adaptive threshold and conservative phonetic equivalence. [Jugar](https://vaderetro.nickuz.workers.dev/).
