@@ -7,3 +7,6 @@ Workers: `npx wrangler deploy` (configuración incluida). Pages: framework None,
 
 - [Proyecto](PROJECT.md)
 - [Playbook](PLAYBOOK.md)
+
+## v0.3 Voice Lab
+Acceso desde el menú o `/voice-lab.html`. Reconocimiento local experimental de latín; el combate sigue usando volumen. Ver PLAYBOOK.md.

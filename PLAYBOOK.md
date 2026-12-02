@@ -20,3 +20,10 @@ Workers: conectar el repositorio, rama main, sin build, deploy `npx wrangler dep
 Pages (alternativa): Framework None, build vacío, output public, root del repositorio.
 Abrir el sitio HTTPS directamente en Chrome/Edge y probar la webcam.
 Drive: documentación incluida localmente; publicación pendiente.
+
+## Voice Lab v0.3
+1. Abrir el juego HTTPS y pulsar Voice Lab en el menú (o `/voice-lab.html`). Cargar motor local y esperar listo; puede tardar en la primera descarga.
+2. Activar micrófono y verificar barra; seleccionar latín o español (control).
+3. Seleccionar ritual, pulsar Recitar, decirlo y pulsar Terminar. La vista preliminar es provisional; el resultado final compara toda la grabación.
+4. Probar frase correcta, una omitida, una cambiada, una extra y ruido/silencio. Comparar con reproducción local; exportar JSON para el próximo ajuste. No confundir error del motor con error de pronunciación.
+5. Apagar micrófono o volver al juego. El combate continúa con volumen; no hay obligación de usar el modelo.
