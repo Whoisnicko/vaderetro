@@ -1,0 +1,22 @@
+# Playbook — Ultima Oratio v0.2
+## Windows
+1. Extraer el ZIP completo.
+2. Ejecutar INICIAR.bat (requiere Python 3 disponible como py o python). Mantener la consola abierta. Abre una pestaña en localhost:8765, 8766 o 8767.
+3. Si el navegador predeterminado no es Chrome/Edge, copiar la URL de la consola y abrirla allí. Alternativa: abrir index.html directamente, aunque el permiso puede depender del navegador.
+4. Pulsar Permitir / probar micrófono. Elegir la webcam en la lista y volver a probar si fuese necesario. Guardar silencio un segundo; luego hablar para ver la barra. Cuando funcione, pulsar Jugar con micrófono.
+## Permisos
+Chrome: chrome://settings/content/microphone. Revisar el permiso del sitio localhost y la entrada elegida. Edge: edge://settings/content/microphone. Windows 11: Configuración > Privacidad y seguridad > Micrófono: acceso al micrófono y acceso de aplicaciones de escritorio; Configuración > Sistema > Sonido > Entrada para comprobar la webcam. Usar auriculares para evitar realimentación del audio de juego.
+## Controles
+WASD caminar, mouse mirar (captura automática al iniciar; clic en escena para retomar), flechas girar, Esc liberar, Espacio recitar en modo prueba. Volumen y sensibilidad en pie de pantalla. Salir apaga micrófono y sonido.
+## Pruebas
+- Inicio, captura del mouse y giro sin mantener clic; Escape y recaptura.
+- Webcam seleccionable, barra en vivo, calibración y ritual por voz.
+- Ambiente, gruñidos, ataque, pasos y latido; volumen cero silencia.
+- Cinco rituales, victoria, derrota y cierre de micrófono.
+## Enlaces
+GitHub: https://github.com/Whoisnicko/vaderetro (main).
+Cloudflare: pendiente de conectar/desplegar; no hay URL verificada.
+Workers: conectar el repositorio, rama main, sin build, deploy `npx wrangler deploy`; assets en public/.
+Pages (alternativa): Framework None, build vacío, output public, root del repositorio.
+Abrir el sitio HTTPS directamente en Chrome/Edge y probar la webcam.
+Drive: documentación incluida localmente; publicación pendiente.
