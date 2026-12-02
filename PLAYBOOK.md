@@ -30,3 +30,6 @@ Drive: documentación incluida localmente; publicación pendiente.
 
 ## v0.4 — HUD en inicio
 Abrir URL HTTPS habitual y recargar Ctrl+F5. Ver VADE RETRO! / PROTOTIPO 0.4. Pulsar Permitir / probar micrófono. Tras calibrar, esperar ESCUCHANDO; decir Vade retro, Satana! y hacer una pausa. Ver texto real y coincidencias encima del escenario. Español: probar La luz protege mi camino. Pausar/reiniciar texto según necesidad. Iniciar partida: HUD desaparece y combate por volumen conserva su entrada. URL de Cloudflare aún no verificada.
+
+## v0.4.1 — Recuperación de Whisper
+Recargar Ctrl+F5, confirmar PROTOTIPO 0.4.1, probar micrófono. El HUD muestra el intento, la etapa, archivo y progreso; cambia automáticamente de perfil ante fallos. Esperar a ESCUCHANDO (incluye inferencia sintética). En caso de error pulsar Copiar diagnóstico y compartir el texto; no incluye audio. Si la primera descarga falla por bloqueo de Hugging Face, el cambio de CDN de librería no lo resolverá. El combate por volumen funciona sin modelo. URL Cloudflare todavía pendiente de registrar.

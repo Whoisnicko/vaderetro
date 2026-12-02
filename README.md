@@ -13,3 +13,6 @@ Acceso desde el menú o `/voice-lab.html`. Reconocimiento local experimental de 
 
 ## v0.4 Live Voice HUD
 Transcripción automática local desde el menú al activar el micrófono. Modelo experimental, pausa/reinicio, comparación con frase de prueba. El juego sigue usando volumen.
+
+## v0.4.1
+Reparación de carga Whisper con bundle y WASM fijados, perfiles alternativos, inferencia de verificación y diagnóstico visible. Ver PROJECT.md y PLAYBOOK.md.
