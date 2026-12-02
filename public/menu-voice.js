@@ -1,6 +1,6 @@
 import {compare,resample} from "./voice-match.js";
 import {makeSegmenter} from "./voice-segment.js";
-import {voiceLoader,describeLoad} from "./voice-loader.js?v=0.4.1";
+import {voiceLoader,describeLoad} from "./voice-loader.js?v=0.4.2";
 const $=id=>document.getElementById(id);
 const status=(msg,badge)=>{$("voiceStatus").textContent=msg;if(badge)$("voiceBadge").textContent=badge};
 let ctx=null,stream=null,source=null,node=null,sink=null,worker=null,ready=false,enabled=true,busy=false,queued=null,timer=0,id=0,generation=0,job=null,segment=null,noise=.005;

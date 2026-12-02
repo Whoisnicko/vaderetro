@@ -1,21 +1,21 @@
 const PROFILES=[
   {
-    "label": "Tiny q8 · jsDelivr",
-    "cdn": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6/dist/",
-    "dtype": "q8",
-    "cache": true
+    "label": "Tiny q8 · Cloudflare (mismo dominio)",
+    "source": "edge",
+    "cache": true,
+    "dtype": "q8"
   },
   {
-    "label": "Tiny q8 · unpkg (sin caché)",
-    "cdn": "https://unpkg.com/@huggingface/transformers@3.7.6/dist/",
-    "dtype": "q8",
-    "cache": false
+    "label": "Tiny q8 · Cloudflare (sin caché)",
+    "source": "edge",
+    "cache": false,
+    "dtype": "q8"
   },
   {
-    "label": "Tiny fp32 · jsDelivr (compatibilidad)",
-    "cdn": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6/dist/",
-    "dtype": "fp32",
-    "cache": false
+    "label": "Tiny q8 · descarga directa",
+    "source": "direct",
+    "cache": false,
+    "dtype": "q8"
   }
 ];
 function createVoiceLoader({spawn,notify,ready,onResult,onFailure,schedule,unschedule,profiles}){
@@ -45,5 +45,5 @@ function createVoiceLoader({spawn,notify,ready,onResult,onFailure,schedule,unsch
  function transcribe(m,transfer){if(state!=="ready"||!current)throw Error("Motor no disponible");current.postMessage(m,transfer)}
  return {start,stop,transcribe,getState:()=>state};
 }
-export function voiceLoader(callbacks){return createVoiceLoader({...callbacks,profiles:PROFILES,spawn:()=>new Worker(new URL("./voice-worker.js?v=0.4.1",import.meta.url),{type:"module"}),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
+export function voiceLoader(callbacks){return createVoiceLoader({...callbacks,profiles:PROFILES,spawn:()=>new Worker(new URL("./voice-worker.js?v=0.4.2",import.meta.url),{type:"module"}),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
 export function describeLoad(m){const prefix="Intento "+m.attempt+"/"+m.total+" · "+(m.profile||"");if(m.type==="retry")return "Reintentando con otra configuración. "+m.error;if(m.type==="stage")return prefix+" · "+m.stage;return prefix+" · "+(m.file||m.status||m.stage||"")+(Number.isFinite(m.progress)?" · "+Math.round(m.progress)+"%":"")}

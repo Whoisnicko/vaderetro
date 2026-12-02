@@ -10,16 +10,24 @@ self.onmessage=async({data:m})=>{
    const p=m.profile;
    step("Comprobando WebAssembly");
    if(typeof WebAssembly==="undefined")throw Error("WebAssembly no disponible en este navegador");
-   if(!p||!["https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6/dist/","https://unpkg.com/@huggingface/transformers@3.7.6/dist/"].includes(p.cdn))throw Error("Configuración del motor inválida");
+   if(!p||!["edge","direct"].includes(p.source))throw Error("Configuración del motor inválida");
+   const edge=p.source==="edge";
+   const runtime=edge?new URL("/__voice/runtime/",self.location.origin).href:"https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6/dist/";
+   let lastFetchError="";
+   const originalFetch=self.fetch.bind(self);
+   self.fetch=async(input,init)=>{const url=typeof input==="string"?input:input?.url||String(input);try{const r=await originalFetch(input,init);if(!r.ok){lastFetchError="HTTP "+r.status+" "+url.split("?")[0];send("progress",{stage,file:lastFetchError,progress:null})}return r}catch(e){lastFetchError="Red: "+url.split("?")[0]+" · "+err(e);send("progress",{stage,file:lastFetchError,progress:null});throw e}};
+   if(edge){step("Verificando ruta del modelo en Cloudflare");const test=await self.fetch(new URL("/__voice/models/Xenova/whisper-tiny/resolve/main/config.json",self.location.origin));if(!test.ok)throw Error("Ruta Cloudflare HTTP "+test.status+" · "+(await test.text()).slice(0,180));const cfg=await test.json();if(cfg.model_type!=="whisper")throw Error("Cloudflare no devolvió el config de Whisper");}
+   self.voiceLastError=()=>lastFetchError;
    step("Importando Transformers.js 3.7.6");
    // The bundled transformers.min.js includes ONNX Runtime; transformers.web.js has bare imports.
-   const {pipeline,env}=await import(p.cdn+"transformers.min.js");
+   const {pipeline,env}=await import(runtime+"transformers.min.js");
    if(typeof pipeline!=="function"||!env)throw Error("La librería no exporta pipeline/env");
    step("Configurando ONNX Runtime / WASM");
    const wasm=env.backends?.onnx?.wasm;
    if(!wasm)throw Error("Backend WASM no disponible");
-   wasm.numThreads=1;wasm.proxy=false;wasm.wasmPaths=p.cdn;
+   wasm.numThreads=1;wasm.proxy=false;wasm.wasmPaths=runtime;
    env.allowLocalModels=false;env.allowRemoteModels=true;
+   if(edge){env.remoteHost=new URL("/__voice/models/",self.location.origin).href;env.remotePathTemplate="{model}/resolve/{revision}/";}
    let useCache=false;
    if(p.cache&&typeof caches!=="undefined"){try{await caches.open("transformers-cache");useCache=true}catch{}}
    env.useBrowserCache=useCache;
@@ -30,7 +38,7 @@ self.onmessage=async({data:m})=>{
    // Run the actual encoder/decoder once before declaring the engine ready.
    await transcriber(new Float32Array(16000),{task:"transcribe",language:"spanish",return_timestamps:false,do_sample:false,max_new_tokens:8});
    send("ready",{dtype:p.dtype,cache:useCache,version:"3.7.6"});
-  }catch(e){send("load-error",{error:stage+": "+err(e)})}finally{loading=false}return;
+  }catch(e){send("load-error",{error:err(e)+(self.voiceLastError?.()?" · "+self.voiceLastError():"")})}finally{loading=false}return;
  }
  if(m.type!=="transcribe")return;
  if(!transcriber||busy){send("result-error",{id:m.id,error:"Motor no disponible u ocupado"});return}

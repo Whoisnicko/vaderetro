@@ -33,3 +33,6 @@ Abrir URL HTTPS habitual y recargar Ctrl+F5. Ver VADE RETRO! / PROTOTIPO 0.4. Pu
 
 ## v0.4.1 — Recuperación de Whisper
 Recargar Ctrl+F5, confirmar PROTOTIPO 0.4.1, probar micrófono. El HUD muestra el intento, la etapa, archivo y progreso; cambia automáticamente de perfil ante fallos. Esperar a ESCUCHANDO (incluye inferencia sintética). En caso de error pulsar Copiar diagnóstico y compartir el texto; no incluye audio. Si la primera descarga falla por bloqueo de Hugging Face, el cambio de CDN de librería no lo resolverá. El combate por volumen funciona sin modelo. URL Cloudflare todavía pendiente de registrar.
+
+## v0.4.2 — Modelo vía Cloudflare
+Actualizar Workers desde main con npx wrangler deploy. Debe incluir main src/worker.mjs y binding ASSETS de wrangler.jsonc; si se usa Pages estático, migrar a Workers para habilitar /__voice/. Abrir /__voice/models/Xenova/whisper-tiny/resolve/main/config.json en el dominio del juego: debe devolver JSON con model_type whisper (no HTML). Recargar Ctrl+F5, confirmar 0.4.2, activar micrófono; primer intento Cloudflare. Si falla, copiar diagnóstico que ahora incluye recurso/HTTP. La voz sigue siendo local. No se verificó URL pública.

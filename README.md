@@ -16,3 +16,6 @@ Transcripción automática local desde el menú al activar el micrófono. Modelo
 
 ## v0.4.1
 Reparación de carga Whisper con bundle y WASM fijados, perfiles alternativos, inferencia de verificación y diagnóstico visible. Ver PROJECT.md y PLAYBOOK.md.
+
+## v0.4.2
+Worker Cloudflare entrega archivos de Whisper desde mismo dominio mediante streaming (rutas limitadas). Desplegar con npx wrangler deploy, no Pages estático para esta función. Sin secretos, sin envío de audio. Ver PLAYBOOK.md.
