@@ -3,7 +3,7 @@
 v0.2 — prototipo de terror 2.5D controlado por voz. Juego estático en `public/index.html`; no necesita compilación. El micrófono se procesa localmente y detecta volumen sostenido, no palabras.
 
 ## Cloudflare
-Workers: `npx wrangler deploy` (configuración incluida). Pages: framework None, sin build, output `public`, rama `main`. Abrir por HTTPS en Chrome o Edge y permitir micrófono. URL de juego pendiente de verificar.
+Workers: `npx wrangler deploy` (configuración incluida). Pages: framework None, sin build, output `public`, rama `main`. Abrir por HTTPS en Chrome o Edge y permitir micrófono. URL oficial: https://vaderetro.nickuz.workers.dev/
 
 - [Proyecto](PROJECT.md)
 - [Playbook](PLAYBOOK.md)
@@ -19,3 +19,6 @@ Reparación de carga Whisper con bundle y WASM fijados, perfiles alternativos, i
 
 ## v0.4.2
 Worker Cloudflare entrega archivos de Whisper desde mismo dominio mediante streaming (rutas limitadas). Desplegar con npx wrangler deploy, no Pages estático para esta función. Sin secretos, sin envío de audio. Ver PLAYBOOK.md.
+
+## v0.4.3
+Escalado responsive de menú, escenario y HUD; pantalla completa. [Jugar](https://vaderetro.nickuz.workers.dev/).

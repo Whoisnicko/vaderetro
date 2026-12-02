@@ -15,7 +15,7 @@ WASD caminar, mouse mirar (captura automática al iniciar; clic en escena para r
 - Cinco rituales, victoria, derrota y cierre de micrófono.
 ## Enlaces
 GitHub: https://github.com/Whoisnicko/vaderetro (main).
-Cloudflare: pendiente de conectar/desplegar; no hay URL verificada.
+Cloudflare (URL oficial aportada): https://vaderetro.nickuz.workers.dev/
 Workers: conectar el repositorio, rama main, sin build, deploy `npx wrangler deploy`; assets en public/.
 Pages (alternativa): Framework None, build vacío, output public, root del repositorio.
 Abrir el sitio HTTPS directamente en Chrome/Edge y probar la webcam.
@@ -36,3 +36,7 @@ Recargar Ctrl+F5, confirmar PROTOTIPO 0.4.1, probar micrófono. El HUD muestra e
 
 ## v0.4.2 — Modelo vía Cloudflare
 Actualizar Workers desde main con npx wrangler deploy. Debe incluir main src/worker.mjs y binding ASSETS de wrangler.jsonc; si se usa Pages estático, migrar a Workers para habilitar /__voice/. Abrir /__voice/models/Xenova/whisper-tiny/resolve/main/config.json en el dominio del juego: debe devolver JSON con model_type whisper (no HTML). Recargar Ctrl+F5, confirmar 0.4.2, activar micrófono; primer intento Cloudflare. Si falla, copiar diagnóstico que ahora incluye recurso/HTTP. La voz sigue siendo local. No se verificó URL pública.
+
+## v0.4.3 — Responsive
+Jugar: https://vaderetro.nickuz.workers.dev/
+Recargar Ctrl+F5. Probar redimensionar ventana, pantalla completa, menú apilado y regreso desde la partida. Verificar proporción 16:9 y que botones/diagnóstico sean accesibles. Despliegue HTTP por verificar.
