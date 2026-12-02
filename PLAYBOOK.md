@@ -58,3 +58,6 @@ https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Calibrar micrófono; seguir si
 
 ## v0.6.3 — Per-device profiles
 https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Activar micrófono → first calibration → verify profile saved. Finish or reload, activate again: perfil recuperado without four stages. Change device: known profile reused, unknown device calibrates once. Recalibrar on demand; cancel preserves saved profile. Test slider and threshold marker; export JSON shows calibrationSource, calibrationSaved, effective threshold. Browser storage scoped to site/browser, private mode or clearing data may remove profile. Drive pending.
+
+## v0.6.4 — Streaming playtest
+https://vaderetro.nickuz.workers.dev/ · Ctrl+F5 · choose Vosk español experimental · activate mic and recover saved profile · wait LISTO · hold Space and speak; check partial text appears during hold, release for final result. Export JSON + optional audio; compare timing.releaseToResultMs, firstPartialMs, blocks and acceptance. Try incorrect phrases deliberately. If Vosk fails, copy diagnostic and choose Base. Then test Base under same conditions. Existing pause retained until latency is validated. No individualized voice training; calibration remains as before. Drive pending.

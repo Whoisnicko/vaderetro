@@ -40,3 +40,6 @@ Guided microphone calibration, adaptive threshold and conservative phonetic equi
 
 ## v0.6.3
 Persistent per-device calibration profiles, manual recalibration, effective dBFS threshold and shared sensitivity adjustment. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.4
+Experimental Vosk Spanish streaming, Whisper Base/Tiny/Small, release-to-result timing. Credits: https://github.com/ccoreilly/vosk-browser and https://alphacephei.com/vosk/models (Apache-2.0); archive https://huggingface.co/Andesprit/vosk-small. [Jugar](https://vaderetro.nickuz.workers.dev/).

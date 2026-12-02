@@ -10,7 +10,7 @@ self.onmessage=async({data:m})=>{
    const p=m.profile;
    step("Comprobando WebAssembly");
    if(typeof WebAssembly==="undefined")throw Error("WebAssembly no disponible en este navegador");
-   if(!p||!["edge","direct"].includes(p.source)||!["Xenova/whisper-small","Xenova/whisper-tiny"].includes(p.model))throw Error("Configuración del motor inválida");
+   if(!p||!["edge","direct"].includes(p.source)||!["Xenova/whisper-small","Xenova/whisper-base","Xenova/whisper-tiny"].includes(p.model))throw Error("Configuración del motor inválida");
    const edge=p.source==="edge";
    const runtime=edge?new URL("/__voice/runtime/",self.location.origin).href:"https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.6/dist/";
    let lastFetchError="";

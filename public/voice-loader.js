@@ -1,7 +1,7 @@
 function profilesFor(model="small"){
- const make=(size,source,cache)=>({model:"Xenova/whisper-"+size,label:(size==="small"?"Small":"Tiny")+(size!==model?" (respaldo)":"")+" q8 · "+(source==="edge"?"Cloudflare":"directo")+(cache?"":" · sin caché"),source,cache,dtype:"q8",timeoutMs:size==="small"?240000:120000});
+ const make=(size,source,cache)=>({model:"Xenova/whisper-"+size,label:(size[0].toUpperCase()+size.slice(1))+(size!==model?" (respaldo)":"")+" q8 · "+(source==="edge"?"Cloudflare":"directo")+(cache?"":" · sin caché"),source,cache,dtype:"q8",timeoutMs:size==="small"?240000:120000});
  const tiny=[make("tiny","edge",true),make("tiny","edge",false),make("tiny","direct",false)];
- return model==="tiny"?tiny:[make("small","edge",true),make("small","direct",false),...tiny];
+ return model==="tiny"?tiny:model==="base"?[make("base","edge",true),make("base","direct",false),...tiny]:[make("small","edge",true),make("small","direct",false),...tiny];
 }
 function createVoiceLoader({spawn,notify,ready,onResult,onFailure,schedule,unschedule,profiles}){
  let current=null,serial=0,timer=null,state="idle",index=0,errors=[],lastStage="";
@@ -30,5 +30,5 @@ function createVoiceLoader({spawn,notify,ready,onResult,onFailure,schedule,unsch
  function transcribe(m,transfer){if(state!=="ready"||!current)throw Error("Motor no disponible");current.postMessage(m,transfer)}
  return {start,stop,transcribe,getState:()=>state};
 }
-export function voiceLoader(callbacks){return createVoiceLoader({...callbacks,profiles:profilesFor(callbacks.model),spawn:()=>new Worker(new URL("./voice-worker.js?v=0.6.1",import.meta.url),{type:"module"}),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
+export function voiceLoader(callbacks){return createVoiceLoader({...callbacks,profiles:profilesFor(callbacks.model),spawn:()=>new Worker(new URL("./voice-worker.js?v=0.6.4",import.meta.url),{type:"module"}),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
 export function describeLoad(m){const prefix="Intento "+m.attempt+"/"+m.total+" · "+(m.profile||"");if(m.type==="retry")return "Reintentando con otra configuración. "+m.error;if(m.type==="stage")return prefix+" · "+m.stage;return prefix+" · "+(m.file||m.status||m.stage||"")+(Number.isFinite(m.progress)?" · "+Math.round(m.progress)+"%":"")}
