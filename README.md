@@ -31,3 +31,6 @@ Official user-reference art direction for playtest: flat perspective, black silh
 
 ## v0.6
 Spanish short-phrase playtest, three-failure phrase rotation, exact textual recognition and exportable session logs (optional audio, local only). [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.1
+Whisper Small Q8 default, Tiny fallback/selector, actual model in logs. Local CPU inference. [Jugar](https://vaderetro.nickuz.workers.dev/).

@@ -49,3 +49,6 @@ https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Check PROTOTIPO 0.5.1. Menu sh
 
 ## v0.6 — Registro de voz
 Abrir https://vaderetro.nickuz.workers.dev/, Ctrl+F5. Activar mic y esperar LISTO. Marcar Guardar audio original si deseás compartir muestras (opt-in). Jugar en español: mantener Espacio, leer, soltar; criatura espera análisis. Probar correcta, frase incorrecta tres veces, silencio, salida. Al finalizar o salir, Registro de partidas: editar notas si lo realmente dicho difiere, exportar JSON o JSON + audio. Adjuntar archivo en el chat para análisis. No se suben logs a GitHub o Cloudflare automáticamente. El audio opt-in desaparece al recargar/iniciar otra partida; textos guardados localmente. Modo volumen anterior y teclado disponibles. Drive pendiente.
+
+## v0.6.1 — Small
+Open https://vaderetro.nickuz.workers.dev/ and Ctrl+F5. Confirm 0.6.1, keep Small selected, activate mic, wait LISTO and verify Modelo activo: whisper-small (not RESPALDO). First download ~249 MB plus runtime. Test the same six phrases and export JSON + audio if desired. Compare acceptance and inference time against v0.6 baseline 5/15 and ~0.99 s mean. Tiny can be selected before playing, or falls back visibly if Small fails. Record requested and actual model. No changes to calibration or matching yet. Drive pending.
