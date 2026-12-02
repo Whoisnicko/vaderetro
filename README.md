@@ -25,3 +25,6 @@ Escalado responsive de menú, escenario y HUD; pantalla completa. [Jugar](https:
 
 ## v0.5
 Push-to-talk con ESPACIO, libro animado, audio completo y normalizado, reconocimiento local bajo demanda. Diagnóstico continuo opcional. [Jugar](https://vaderetro.nickuz.workers.dev/)
+
+## v0.5.1 Minimal Ritual
+Official user-reference art direction for playtest: flat perspective, black silhouette/red eyes, geometric book, gold repulsion rings, clean HUD and three illustrated tutorial cards. [Jugar](https://vaderetro.nickuz.workers.dev/).

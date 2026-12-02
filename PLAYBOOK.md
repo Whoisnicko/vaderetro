@@ -43,3 +43,6 @@ Recargar Ctrl+F5. Probar redimensionar ventana, pantalla completa, menú apilado
 
 ## v0.5 — Push-to-talk
 https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Menú: permitir micrófono, esperar LISTO, mantener botón de recitación, leer, soltar. Ver texto original, métricas y reproducción; diagnóstico continuo opcional. Partida: mantener ESPACIO, observar libro elevado, recitar y soltar; la defensa sigue dependiendo de volumen, no del texto. Whisper muestra qué entendió al terminar, sin escuchar continuamente. Probar conversaciones sin tecla (sin transcripción/repulsión), pérdida de foco, frases con pausa, dos intentos y modo sin mic. Modelo Tiny conservado. Drive pendiente.
+
+## v0.5.1 — Minimal Ritual art playtest
+https://vaderetro.nickuz.workers.dev/ · Ctrl+F5. Check PROTOTIPO 0.5.1. Menu shows three tutorial panels. Enter no-mic mode to validate presentation, walk/turn, hold Space (book appears), release after charging (two gold rings and retreat), HUD updates; then test microphone and transcriptions as in 0.5. Check resizing and fullscreen. No change to combat or ASR logic. Drive pending.
