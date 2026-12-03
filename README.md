@@ -61,3 +61,6 @@ Real-time combat: movement and enemy attacks continue while voice recognition ru
 
 ## v0.7.1
 Living Grimoire: real Canvas words illuminate from provisional streaming recognition; final validation remains authoritative, combat stays live. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.7.2
+Auto Cast: Dual Flexible provisional consensus and 300 ms acoustic silence trigger final validation automatically; manual release remains available. [Jugar](https://vaderetro.nickuz.workers.dev/).
