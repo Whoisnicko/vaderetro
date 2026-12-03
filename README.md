@@ -58,3 +58,6 @@ Zero Friction: Dual Flexible default, automatic ambient microphone setup with gr
 
 ## v0.7.0
 Real-time combat: movement and enemy attacks continue while voice recognition runs, immediate validated repulsion, stale-result guards and analysis damage telemetry. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.7.1
+Living Grimoire: real Canvas words illuminate from provisional streaming recognition; final validation remains authoritative, combat stays live. [Jugar](https://vaderetro.nickuz.workers.dev/).
