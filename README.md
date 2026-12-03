@@ -49,3 +49,6 @@ Opt-in Vosk contextual grammar, 150 ms release tail, labeled positive/negative v
 
 ## v0.6.6
 Experimental dual Vosk recognition with strict consensus, negation veto, word confidence diagnostics and per-recognizer timing. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.7
+Experimental Dual Flexible with bounded benign edge expressions (por favor, trailing sí), full-ritual consensus and negation veto. Extended QA and detailed decision telemetry. [Jugar](https://vaderetro.nickuz.workers.dev/).
