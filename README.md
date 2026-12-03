@@ -52,3 +52,6 @@ Experimental dual Vosk recognition with strict consensus, negation veto, word co
 
 ## v0.6.7
 Experimental Dual Flexible with bounded benign edge expressions (por favor, trailing sí), full-ritual consensus and negation veto. Extended QA and detailed decision telemetry. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.8
+Zero Friction: Dual Flexible default, automatic ambient microphone setup with gradual accepted-speech gain adaptation, preserved manual profiles and collapsed advanced settings. [Jugar](https://vaderetro.nickuz.workers.dev/).
