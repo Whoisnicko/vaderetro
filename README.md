@@ -46,3 +46,6 @@ Experimental Vosk Spanish streaming, Whisper Base/Tiny/Small, release-to-result 
 
 ## v0.6.5
 Opt-in Vosk contextual grammar, 150 ms release tail, labeled positive/negative voice QA with latency and JSON export. Vosk free remains default. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.6
+Experimental dual Vosk recognition with strict consensus, negation veto, word confidence diagnostics and per-recognizer timing. [Jugar](https://vaderetro.nickuz.workers.dev/).

@@ -59,7 +59,11 @@ export const QA_CASES=Object.freeze([
     "expected": "Déjame en paz",
     "spoken": "[Silencio durante 2 segundos]",
     "valid": false
-  }
+  },
+  {expected:"Dios me protege",spoken:"Dios nunca me protege",valid:false},
+  {expected:"Aléjate de mí",spoken:"No te alejes de mí",valid:false},
+  {expected:"Déjame en paz",spoken:"No me dejes en paz",valid:false},
+  {expected:"Dios me protege",spoken:"Quiero una taza de café",valid:false}
 ]);
 export function contextGrammar(phrases){return JSON.stringify([...new Set([...phrases.map(s=>s.toLowerCase()),"dios no me protege","la luz no vence","no te alejes de mí","aléjate de","déjame","hola cómo estás","buenos días","no","sí","[unk]"])])}
 export function summarizeQA(rows){const measured=rows.filter(r=>["accepted","mismatch","no_voice"].includes(r.outcome));const positive=measured.filter(r=>r.valid),negative=measured.filter(r=>!r.valid);const fp=negative.filter(r=>r.outcome==="accepted").length,tp=positive.filter(r=>r.outcome==="accepted").length;const times=measured.map(r=>r.releaseToResultMs).filter(Number.isFinite).sort((a,b)=>a-b);return {positive:positive.length,negative:negative.length,tp,fp,acceptance:positive.length?tp/positive.length:null,falsePositiveRate:negative.length?fp/negative.length:null,meanMs:times.length?times.reduce((a,b)=>a+b,0)/times.length:null,p95Ms:times.length?times[Math.ceil(times.length*.95)-1]:null,technical:rows.length-measured.length}}
