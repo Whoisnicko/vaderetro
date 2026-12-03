@@ -1,0 +1,29 @@
+{
+  "name": "vaderetro-holy-order",
+  "version": "0.8.0-alpha.0",
+  "private": true,
+  "scripts": {
+    "build:lab": "node scripts/build-lab.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "npm run build:lab && npm run preview:lab && npm run preview:roles && node scripts/build-abbey-preview.mjs && node scripts/build-hospital-preview.mjs && node scripts/build-mansion-preview.mjs && node scripts/build-roster-preview.mjs && playwright test",
+    "preview:lab": "node scripts/build-standalone.mjs",
+    "serve:coop": "npm run build:lab && node src/coop/server.mjs",
+    "bench:coop": "node scripts/bench-coop.mjs",
+    "preview:roles": "node scripts/build-roles-preview.mjs",
+    "preview:abbey": "npm run build:lab && node scripts/build-abbey-preview.mjs",
+    "prepare:voice": "node scripts/prepare-voice.mjs",
+    "serve:coop:voice": "npm run build:lab && node src/coop/server.mjs --voice",
+    "preview:hospital": "npm run build:lab && node scripts/build-hospital-preview.mjs",
+    "preview:mansion": "npm run build:lab && node scripts/build-mansion-preview.mjs",
+    "verify:previews": "npm run build:lab && npm run preview:lab && npm run preview:roles && node scripts/build-abbey-preview.mjs && node scripts/build-hospital-preview.mjs && node scripts/build-mansion-preview.mjs && node scripts/build-roster-preview.mjs && node scripts/preview-manifest.mjs",
+    "preview:roster": "npm run build:lab && node scripts/build-roster-preview.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "esbuild": "0.25.10"
+  }
+}

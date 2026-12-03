@@ -42,13 +42,13 @@
     },
     {
       "file": "VADE_RETRO_0.8.0B_Banco_de_clases.html",
-      "bytes": 20443,
-      "sha256": "3ac3b6d301e9b085ad57722ad0387b7f9a446108c090fd1cc52fdf6f5ead7184"
+      "bytes": 20743,
+      "sha256": "eec7119584535f5a4cca0890f432163cafba495abd7d5010fc76ebc07f32267a"
     },
     {
       "file": "VADE_RETRO_0.8.0E_Abadia_del_Silencio.html",
-      "bytes": 557775,
-      "sha256": "7de57256571915b7aaea5d465fd31fe95dc3b6fafde73de778de3abd009b157e",
+      "bytes": 571177,
+      "sha256": "cf8bfc97b0a9fce426e6397b48f81e13be94d50e46654b513865ebc9831e4733",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {

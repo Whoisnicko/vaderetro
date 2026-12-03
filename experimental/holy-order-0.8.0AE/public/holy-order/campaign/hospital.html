@@ -1,0 +1,14 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VADE RETRO! · Hospital de la Misericordia</title><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="./hospital.css"></head>
+<body><main id="world" tabindex="0" aria-label="Hospital de la Misericordia en 3D"></main>
+<header><div class="seal" aria-hidden="true">✠</div><div><strong>VADE RETRO!</strong><small>HOSPITAL DE LA MISERICORDIA · PROTOTIPO PRIVADO</small></div><button id="guide" type="button" aria-pressed="true">Guía visible</button></header>
+<div class="crosshair" aria-hidden="true"></div>
+<div class="status"><div id="zone">ENTRADA</div><span id="height"></span></div>
+<div id="hint" role="status"></div>
+<section id="brief" aria-label="Diario y controles de ensayo">
+ <h2>Registro del hospicio</h2><p id="goal"></p><p id="pressure"></p>
+ <div class="actions"><label>Clase de ensayo <select id="role"><option value="occultist">Ocultista</option><option value="nun">Monja</option><option value="priest">Sacerdote</option><option value="inquisitor">Inquisidor</option></select></label><button id="interact" type="button">Interactuar (E)</button></div>
+ <ul id="records"></ul><p id="route"></p><p id="feedback" role="status"></p>
+</section>
+<section id="menu"><div class="kicker">ARCHIVO DE LA ORDEN · P1</div><h1>Hospital de la<br>Misericordia</h1><p>Ensayo local e individual del recorrido y los dos focos. Cambiá de clase para probar la misión. No incluye enemigos, partida cooperativa ni reconocimiento de voz.</p><button id="start" disabled>Entrar al hospital</button><p class="controls"><kbd>WASD</kbd> Mover · <kbd>Flechas</kbd> Mirar · <kbd>Shift</kbd> Correr · <kbd>E</kbd> Interactuar · <kbd>Esc</kbd> Pausa</p><p id="error" role="alert" hidden></p></section>
+<section id="matrix" aria-label="Matriz de registros" hidden><h2>Matriz de registros</h2><p>Elegí la marca y la sala para cada guardia según las cuatro pistas de botica y archivo.</p><div id="fields"></div><button id="confirm" type="button">Confirmar registro</button> <button id="close" type="button">Volver</button><p id="matrixResult" role="status"></p></section>
+<script type="module" src="./hospital-walk.mjs"></script></body></html>

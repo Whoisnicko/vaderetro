@@ -1,0 +1,8 @@
+node_modules/
+public/holy-order/vendor/
+test-results/
+playwright-report/
+.npm-cache/
+dist/
+.local-playwright/
+.local-voice/

@@ -1,0 +1,11 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VADE RETRO! · Recorrido de abadía</title><link rel="stylesheet" href="../lab.css"><link rel="stylesheet" href="./walk.css"></head>
+<body><main id="world" aria-label="Abadía 3D en primera persona"></main>
+<header><div class="seal" aria-hidden="true">✠</div><div><strong>VADE RETRO!</strong><small>ABADÍA DEL SILENCIO · DEMO INDIVIDUAL</small></div><a href="./">Ver plano</a></header>
+<div class="crosshair" aria-hidden="true"></div>
+<div class="status"><div id="zone">ATRIO</div><span id="metric">Inicializando…</span></div>
+<div id="hint" role="status"></div>
+<section id="mission"><p id="task"></p><ol id="clues"></ol><p id="feedback" role="status"></p><p id="signs"></p><p id="threatStatus" role="status" hidden></p><p id="ritualLine" hidden></p></section>
+<section id="menu"><div class="kicker">ARCHIVO DE LA ORDEN · 04</div><h1>La abadía<br>del silencio</h1><p>Tres pistas abren la cripta. Rechazá a la aparición, sellá el relicario y volvé al atrio. Esta demo individual usa el teclado en lugar del micrófono.</p><button id="start" disabled>Entrar al recorrido</button> <button id="visibility" type="button" aria-pressed="false">Visibilidad: ambiente</button><p class="controls"><kbd>WASD</kbd> Mover · <kbd>Flechas</kbd> Girar · <kbd>Shift</kbd> Correr · <kbd>E</kbd> Interactuar · <kbd>Espacio</kbd> Repeler · <kbd>Esc</kbd> Pausa</p><p id="error" role="alert" hidden></p></section>
+<section id="outcome" hidden aria-labelledby="outcomeTitle"><p class="kicker">INFORME DE LA ORDEN</p><h2 id="outcomeTitle"></h2><p id="outcomeDetail"></p><button id="replay" type="button">Volver a jugar</button></section>
+<section id="puzzle" aria-label="Atril" hidden><h2>Atril de la biblioteca</h2><p>Ordená los tres sellos según el diario.</p><div id="pick"></div><button id="confirm">Confirmar</button> <button id="close">Volver</button></section>
+<script type="module" src="./walk.mjs"></script></body></html>

@@ -1,0 +1,22 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createRitualGate} from '../src/coop/ritual-gate.mjs';
+const slot={phrase:{id:'light',text:'La luz vence'},stage:0};
+test('ritual network gate denies without microphone capability and binds a single offer',()=>{
+ let now=0,commits=0;
+ assert.equal(createRitualGate().begin('priest',slot).code,'voice_not_configured');
+ const gate=createRitualGate({enabled:true,now:()=>now});
+ assert.equal(gate.begin('hunter',null).code,'ritual_unavailable');
+ const offer=gate.begin('a',slot).offer;
+ assert.equal(Object.hasOwn(offer,'owner'),false);
+ const report={id:offer.id,phrase:'light',accepted:true},check=()=>true,commit=()=>!!++commits;
+ assert.equal(gate.resolve('b',report,check,commit).code,'unknown_attempt');
+ assert.equal(gate.resolve('a',report,check,commit).ok,true);
+ assert.equal(gate.resolve('a',report,check,commit).code,'unknown_attempt');
+ assert.equal(commits,1);
+ assert.equal(gate.begin('a',slot).code,'ritual_busy');
+ now=1400;const b=gate.begin('a',slot).offer;
+ now+=12_000;
+ assert.equal(gate.resolve('a',{...report,id:b.id},check,commit).code,'ritual_expired');
+ assert.equal(commits,1);
+});
