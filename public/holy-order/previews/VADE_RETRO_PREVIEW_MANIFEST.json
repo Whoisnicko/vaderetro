@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "title": "VADE RETRO! The Holy Order",
+  "scope": "private_local_review_only",
+  "productionApproved": false,
+  "maps": {
+    "abbey": "local_coop_candidate",
+    "hospital": "experimental_only",
+    "mansion": "experimental_only"
+  },
+  "sourceDependencyLockSHA256": "ce5572fc180e27414e9efbd38d38b9a71a4cbcbc0263fde2ed8875813c32d910",
+  "bundledNotices": [
+    {
+      "name": "three",
+      "version": "0.180.0",
+      "spdx": "MIT",
+      "file": "THREE-LICENSE.txt",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    }
+  ],
+  "exclusions": [
+    "microphone_audio",
+    "speech_transcripts",
+    "voice_model_binaries",
+    "credentials",
+    "node_modules",
+    "test_caches"
+  ],
+  "externalValidation": [
+    "four_humans",
+    "real_speech",
+    "target_GPU",
+    "private_WSS",
+    "distribution_clearance"
+  ],
+  "artifacts": [
+    {
+      "file": "VADE_RETRO_0.8.0A_Laboratorio.html",
+      "bytes": 505141,
+      "sha256": "8e7c11c436c9040b73f255911bb04a99b4228ba0efa5a470131729f565cdd18b",
+      "embeddedNotice": "THREE-LICENSE.txt"
+    },
+    {
+      "file": "VADE_RETRO_0.8.0B_Banco_de_clases.html",
+      "bytes": 20443,
+      "sha256": "3ac3b6d301e9b085ad57722ad0387b7f9a446108c090fd1cc52fdf6f5ead7184"
+    },
+    {
+      "file": "VADE_RETRO_0.8.0E_Abadia_del_Silencio.html",
+      "bytes": 557775,
+      "sha256": "7de57256571915b7aaea5d465fd31fe95dc3b6fafde73de778de3abd009b157e",
+      "embeddedNotice": "THREE-LICENSE.txt"
+    },
+    {
+      "file": "VADE_RETRO_0.8.0L_Galeria_Orden.html",
+      "bytes": 505401,
+      "sha256": "1dab3323af6841688da1eb4014da3d3c2ab2e4bcf4e0f5bc7ea497c8849eb3e0",
+      "embeddedNotice": "THREE-LICENSE.txt"
+    },
+    {
+      "file": "VADE_RETRO_P1_Prototipo_Hospital.html",
+      "bytes": 568209,
+      "sha256": "7e35dcb263c4acefa142cba71ae0a900e18239cc9ab26a57032bbebf3f9f71f0",
+      "embeddedNotice": "THREE-LICENSE.txt"
+    },
+    {
+      "file": "VADE_RETRO_P1_Prototipo_Mansion.html",
+      "bytes": 569069,
+      "sha256": "4e057ebdf68c56d3135c464bc34bba7e7add533424800aac394b827f3c60c888",
+      "embeddedNotice": "THREE-LICENSE.txt"
+    }
+  ]
+}
