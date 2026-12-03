@@ -43,3 +43,6 @@ Persistent per-device calibration profiles, manual recalibration, effective dBFS
 
 ## v0.6.4
 Experimental Vosk Spanish streaming, Whisper Base/Tiny/Small, release-to-result timing. Credits: https://github.com/ccoreilly/vosk-browser and https://alphacephei.com/vosk/models (Apache-2.0); archive https://huggingface.co/Andesprit/vosk-small. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.6.5
+Opt-in Vosk contextual grammar, 150 ms release tail, labeled positive/negative voice QA with latency and JSON export. Vosk free remains default. [Jugar](https://vaderetro.nickuz.workers.dev/).

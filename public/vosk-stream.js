@@ -26,7 +26,7 @@ export function voskLoader({notify,ready,onFailure}){
  let model=null,stopped=false,timer=null,session=null,loaded=false;
  function stop(){stopped=true;clearTimeout(timer);session?.cancel();session=null;try{model?.terminate()}catch{}model=null;loaded=false}
  function fail(message){if(stopped)return;stop();onFailure(String(message?.message||message||"Error Vosk"))}
- function make(options){return createStreamingSession({...options,recognizer:new model.KaldiRecognizer(16000),now:()=>performance.now(),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
+ function make(options){return createStreamingSession({...options,recognizer:new model.KaldiRecognizer(16000,options.grammar||undefined),now:()=>performance.now(),schedule:(fn,ms)=>setTimeout(fn,ms),unschedule:clearTimeout})}
  async function start(){try{notify("Descargando Vosk español (39,7 MB + runtime)");timer=setTimeout(()=>fail("Vosk: tiempo de carga agotado"),240000);const api=await runtime();if(stopped)return;model=new api.Model(new URL(ARCHIVE,location.origin).href,-1);model.on("error",m=>fail(m?.error));model.on("load",m=>{if(stopped)return;if(!m.result){fail("Vosk no pudo abrir el modelo");return}try{notify("Verificando reconocimiento local");session=make({partial:()=>{},done:()=>{if(stopped)return;session=null;loaded=true;clearTimeout(timer);ready({model:MODEL,profile:"Vosk español · streaming local"})},error:fail,profile:null,resample:x=>x,rate:16000});session.feed(new Float32Array(1600));session.finish(performance.now())}catch(e){fail(e)}})}catch(e){fail(e)}}
  function begin(options){if(!loaded||stopped)throw Error("Vosk no disponible");session?.cancel();session=make(options);return session}
  return {start,stop,begin,streaming:true};
