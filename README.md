@@ -55,3 +55,6 @@ Experimental Dual Flexible with bounded benign edge expressions (por favor, trai
 
 ## v0.6.8
 Zero Friction: Dual Flexible default, automatic ambient microphone setup with gradual accepted-speech gain adaptation, preserved manual profiles and collapsed advanced settings. [Jugar](https://vaderetro.nickuz.workers.dev/).
+
+## v0.7.0
+Real-time combat: movement and enemy attacks continue while voice recognition runs, immediate validated repulsion, stale-result guards and analysis damage telemetry. [Jugar](https://vaderetro.nickuz.workers.dev/).
