@@ -1,14 +1,14 @@
-<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VADE RETRO! · Banco de clases</title><style>:root{background:#0f1218;color:#f4e6cf;color-scheme:dark;font:15px system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;gap:13px;padding:16px clamp(15px,4vw,56px);border-bottom:1px solid #68574350}header a{display:grid;place-items:center;font-size:24px;width:44px;height:44px;text-decoration:none;color:#e6bf7a;border:1px solid #a5814b}header strong{font:700 22px Georgia}small{display:block;font-size:10px;letter-spacing:.13em;color:#d8b377}header span{margin-left:auto;font-size:13px}main{max-width:1500px;margin:auto;padding:clamp(14px,4vw,55px);display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:24px}aside,.map{border:1px solid #68574370;background:#14171d;padding:18px}h1{font:500 clamp(32px,5vw,50px)/.92 Georgia;margin:8px 0 18px}.eyebrow{color:#d2ad6b;letter-spacing:.13em;font-size:10px}p{color:#c4bba9;line-height:1.45}label{display:block;margin:12px 0}input,select,button{display:block;width:100%;font:inherit;color:#f5e9d4;background:#15161a;border:1px solid #766244;padding:9px;margin-top:5px}button{cursor:pointer;background:#2b2218}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #e5bd77}button:disabled{opacity:.45;cursor:not-allowed}#slots{margin:10px 0;padding:0;list-style:none}#slots li{padding:9px 4px;border-bottom:1px solid #6d5d3d55}#slots small{font-size:11px;letter-spacing:normal;color:#c5bca7}.buttons{display:grid;gap:6px}#notice{color:#f2bf85;min-height:1.4em}#roomCode{letter-spacing:.15em}#stage{position:relative;overflow:hidden;height:clamp(265px,55vh,640px);background:#0e1117}#stage canvas{display:block;width:100%;height:100%}kbd{border:1px solid #766244;padding:2px 5px;margin-inline:4px}[hidden]{display:none!important}@media(max-width:750px){main{grid-template-columns:1fr}}
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VADE RETRO! · Banco de clases</title><style>:root{background:#0f1218;color:#f4e6cf;color-scheme:dark;font:15px system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;gap:13px;padding:16px clamp(15px,4vw,56px);border-bottom:1px solid #68574350}header a{display:grid;place-items:center;font-size:24px;width:44px;height:44px;text-decoration:none;color:#e6bf7a;border:1px solid #a5814b}header strong{font:700 22px Georgia}small{display:block;font-size:10px;letter-spacing:.13em;color:#d8b377}header span{margin-left:auto;font-size:13px}main{max-width:1500px;margin:auto;padding:clamp(14px,4vw,55px);display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:24px}aside,.map{border:1px solid #68574370;background:#14171d;padding:18px}h1{font:500 clamp(32px,5vw,50px)/.92 Georgia;margin:8px 0 18px}.eyebrow{color:#d2ad6b;letter-spacing:.13em;font-size:10px}p{color:#c4bba9;line-height:1.45}label{display:block;margin:12px 0}input,select,button{display:block;width:100%;font:inherit;color:#f5e9d4;background:#15161a;border:1px solid #766244;padding:9px;margin-top:5px}button{cursor:pointer;background:#2b2218}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #e5bd77}button:disabled,#voiceEnable[aria-disabled="true"]{opacity:.45;cursor:not-allowed}#slots{margin:10px 0;padding:0;list-style:none}#slots li{padding:9px 4px;border-bottom:1px solid #6d5d3d55}#slots small{font-size:11px;letter-spacing:normal;color:#c5bca7}.buttons{display:grid;gap:6px}#notice{color:#f2bf85;min-height:1.4em}#roomCode{letter-spacing:.15em}#stage{position:relative;overflow:hidden;height:clamp(265px,55vh,640px);background:#0e1117}#stage canvas{display:block;width:100%;height:100%}kbd{border:1px solid #766244;padding:2px 5px;margin-inline:4px}[hidden]{display:none!important}@media(max-width:750px){main{grid-template-columns:1fr}}
 
 #classPanel{margin-top:16px;border-top:1px solid #68574370;padding-top:10px}#classPanel h2{font:500 27px Georgia;margin:10px 0}.role-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;align-items:end}.role-actions label{margin:0}.role-stats,.role-report{color:#e9bd78}.role-clues{color:#dfc294}.role-clues:empty{display:none}
 
-#missionPanel{margin-top:16px;border-top:1px solid #68574370;padding-top:10px}#missionPanel h2{font:500 27px Georgia;margin:8px 0}.mission-order{display:grid;align-items:end;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:6px}.mission-order label{margin:0}.mission-clues:empty{display:none}.mission-clues,.mission-result{color:#e9bd78}
+#missionPanel{margin-top:16px;border-top:1px solid #68574370;padding-top:10px}#missionPanel h2{font:500 27px Georgia;margin:8px 0}.mission-order{display:grid;align-items:end;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:6px}.mission-order label{margin:0}.lectern-help,.lectern-draft,.mission-order>button{grid-column:1/-1}.lectern-help,.lectern-draft{margin:3px 0}.lectern-draft{color:#e9bd78}.mission-order [aria-invalid=true]{border-color:#f3ac89}.mission-clues:empty{display:none}.mission-clues,.mission-result{color:#e9bd78}
 
 #danger{color:#f3ac89;font-weight:650}#danger:empty{display:none}
 
 #sfx{padding:6px 10px;margin:8px 0 0;font-size:12px}#sfx[aria-pressed=true]{border-color:#c9a860;color:#ffe2a2}
 
-#firstPerson{padding:6px 10px;margin:8px 5px 0 0;font-size:12px}#cameraHelp{font-size:12px;margin:5px 0}#stage:focus-visible{outline:1px solid #c9a860;outline-offset:1px}
+#firstPerson{padding:6px 10px;margin:8px 5px 0 0;font-size:12px}#cameraHelp{font-size:12px;margin:5px 0}#stage:focus-visible{outline:2px solid #e5bd77;outline-offset:2px}
 
 #stage{scroll-margin-top:12px}#viewHud{display:none;position:absolute;inset:0;z-index:1;pointer-events:none}#stage[data-view=first-person] #viewHud{display:block}#viewHud i{position:absolute;top:50%;left:50%;width:5px;height:5px;border:1px solid #f5e2ca;border-radius:50%;transform:translate(-50%,-50%)}#viewRoom,#viewDanger{position:absolute;padding:5px 8px;background:#111318d9;border:1px solid #a6895c59;font-size:11px}#viewRoom{top:10px;left:10px;letter-spacing:.06em}#viewDanger{bottom:12px;left:50%;transform:translateX(-50%);color:#ffc9ad}#viewDanger:empty{display:none}
 
@@ -40,11 +40,11 @@ header span{max-inline-size:35%;overflow-wrap:anywhere}
 
 #playtestReport{margin-top:18px;padding-top:12px;border-top:1px solid #68574370}#playtestReport summary{cursor:pointer;color:#f3dfbb}#reportStatus:empty{display:none}
 
-#renderStatus{color:#ffcd9b}#renderStatus:empty{display:none}#stage[data-graphics=paused] canvas{visibility:hidden}#stage[data-graphics=paused] #viewHud{display:none}
+#renderStatus{color:#ffcd9b}#renderStatus:empty{margin:0}#stage[data-graphics=paused] canvas{visibility:hidden}#stage[data-graphics=paused] #viewHud{display:none}
 
 #linkHealth{color:#ffcd9b}#linkHealth:empty,#ping:empty{display:none}
 
-#abbeyGuide{margin-top:14px;padding:10px;border:1px solid #68574370}#abbeyGuide summary{cursor:pointer;color:#f3dfbb}#abbeyGuide p{margin-bottom:0}
+#abbeyGuide{margin-top:14px;padding:10px;border:1px solid #68574370}#abbeyGuide summary{cursor:pointer;color:#f3dfbb}#abbeyGuide p{margin-bottom:0}#abbeyGuide summary:focus-visible{outline:2px solid #e5bd77;outline-offset:4px}
 
 #qualityControl,#keyboardControl{font-size:12px;margin:8px 0}#qualityControl select,#keyboardControl select{min-height:34px}
 
@@ -53,6 +53,7 @@ header span{max-inline-size:35%;overflow-wrap:anywhere}
 #roundResult{scroll-margin-top:12px;margin:0 0 16px;padding:15px;border:1px solid #b39667;background:#1e1b19;overflow-wrap:anywhere}
 #roundResult h2{font:600 clamp(24px,4vw,38px) Georgia;color:#f8e3bc;margin:6px 0}
 #roundResult p{margin:8px 0}#roundResult p:empty{display:none}
+#roundResult #roundLinkStatus:empty{display:block;margin:0}
 #roundResult button{min-height:44px}
 
 #viewObjective{position:absolute;top:10px;right:10px;max-inline-size:43%;padding:5px 8px;background:#111318e8;border:1px solid #a6895c80;color:#f8d99e;font-size:11px;overflow-wrap:anywhere}
@@ -67,6 +68,116 @@ header span{max-inline-size:35%;overflow-wrap:anywhere}
 #mousePrefs .aim-check{display:flex;align-items:center;gap:8px}
 #mouseInvert{inline-size:1.1rem;block-size:1.1rem;margin:0;flex:none;accent-color:#d8ad65}
 #mousePercent{color:#f0d2a1}
+
+.mission-verse{font-family:Georgia,serif;color:#f8dfb1;border-inline-start:2px solid #b99b60;padding-inline-start:8px}
+.coop-grimoire{border:1px solid #a6895c94;padding:8px 12px;background:#15151def;color:#eee1ca}
+.coop-grimoire small{display:block;color:#d7c4a0;letter-spacing:.04em;margin-bottom:3px}
+.grimoire-words{font-family:Georgia,serif;font-size:1.13rem;overflow-wrap:anywhere}
+.grimoire-words [data-heard=provisional]{color:#ffdf9c;text-decoration:underline;text-underline-offset:.21em}
+.grimoire-words [data-heard=confirmed]{color:#dcf2be;font-weight:700}
+.coop-grimoire[data-phase=rejected] small{color:#ffbcad}
+#viewGrimoire{position:absolute;top:calc(50% + 16px);left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);text-align:center}
+#viewHud:has(#viewGrimoire:not([hidden])) #viewHint{visibility:hidden}
+#stage[data-large-hud=true] #viewGrimoire{font-size:1rem;background:#121318}
+
+.rescue-report{color:#edca91}.rescue-report:empty{margin:0}
+
+#rolePreview{margin:10px 0;padding:9px;border:1px solid #68574370}
+#rolePreview summary{color:#f3dfbb;cursor:pointer}
+#rolePreview summary:focus-visible{outline:2px solid #e5bd77;outline-offset:4px}
+.role-preview-card{display:grid;grid-template-columns:clamp(64px,7vw,88px) minmax(0,1fr);gap:8px;margin:8px 0;align-items:start}
+.role-preview-card img{display:block;width:100%;height:auto;aspect-ratio:6/7;border:1px solid #89704b77;background:#161a22}
+.role-preview-card img:not([src]){visibility:hidden}
+.role-preview-card strong{font:600 17px Georgia;color:#ffe2af}
+.role-preview-card small{font-size:11px;letter-spacing:normal;color:#d8b377;margin-top:3px}
+.role-preview-card p{margin:4px 0;color:#e2d4be;font-size:12px;line-height:1.35}
+#rolePreview a{color:#f3dfbb;font-size:12px}
+
+#codeHelp,#copyCodeStatus{font-size:13px;margin:5px 0 10px}
+#copyCodeStatus:empty{margin:0}
+#code[aria-invalid="true"]{border-color:#f2bf85}
+#manualCode{letter-spacing:.12em}
+
+.nun-support{margin-top:12px;border-inline-start:2px solid #a5814b;padding-inline-start:12px}
+.nun-support p{margin:6px 0}
+.nun-support summary{color:#e9bd78;cursor:pointer}
+.nun-support summary:focus-visible{outline:2px solid #e5bd77}
+
+.inquisitor-kit{margin:5px 0 12px;border-inline-start:2px solid #a5814b;padding-inline-start:12px;color:#f4e6cf}
+
+#abbeyVoiceGuide{border-inline-start:2px solid #a5814b;margin:10px 0;padding-inline-start:12px}
+#abbeyVoiceGuide summary{color:#e9bd78;cursor:pointer}
+#abbeyVoiceGuide summary:focus-visible{outline:2px solid #e5bd77}
+#abbeyVoiceGuide ol{margin:10px 0;padding-inline-start:23px;color:#dfd1b9;line-height:1.5}
+#abbeyVoiceGuide li+li{margin-block-start:8px}
+
+#micSelection{overflow-wrap:anywhere}
+#micSensitivityStatus:empty{margin:0}
+#micSensitivityValue{color:#e9bd78;font-variant-numeric:tabular-nums}
+#micSettings summary:focus-visible,#playtestReport summary:focus-visible{outline:2px solid #e5bd77}
+
+/* Let the full roster name wrap and keep the slider inside its panel. */
+#slots li{overflow-wrap:anywhere}
+#micSensitivity{margin-inline:0}
+#mousePrefs summary:focus-visible,#audioMix summary:focus-visible,header a:focus-visible{outline:2px solid #e5bd77;outline-offset:2px}
+
+.playtest-guide-link a,.playtest-guide a{color:#f3dfbb;text-underline-offset:.2em}
+.playtest-guide-link a:focus-visible,.playtest-guide a:focus-visible{outline:2px solid #e5bd77;outline-offset:3px}
+main.playtest-guide{display:block;max-width:760px;overflow-wrap:anywhere;line-height:1.55}
+.playtest-guide section{background:#14171d;border:1px solid #68574370;margin:14px 0;padding:clamp(12px,3vw,24px)}
+.playtest-guide section h2{margin:0 0 9px;font:500 clamp(23px,4vw,30px) Georgia}
+.playtest-guide section p:last-child{margin-bottom:0}
+.playtest-guide :is(ul,ol){padding-inline-start:22px}
+.playtest-guide li+li{margin-top:8px}
+.playtest-guide code{color:#ffe5b3}
+
+#lobbyReadiness,#abbeyLobbyVoice{padding:7px 10px;margin:10px 0 6px;background:#1d1b18;border-inline-start:2px solid #b29364;color:#f2dfb8;font-size:.85rem;overflow-wrap:anywhere}
+
+#viewNotice[data-link-wait]{left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);text-align:center;background:#211a15f5}
+
+#roundParty{padding-inline-start:1.35rem;margin:.75em 0;color:#ebdac2}
+#roundParty li{margin:4px 0;line-height:1.4}
+#roundParty strong{font:inherit;font-weight:700;color:#f7e1b5}
+
+/* Local settings, distinct from pausing the solo run. */
+#abbeyOptions{padding:6px 10px;margin:8px 0 0;font-size:12px}
+#abbeyOptionsPanel{box-sizing:border-box;inline-size:min(26rem,calc(100% - 32px));max-block-size:calc(100dvh - 32px);overflow:auto;padding:clamp(14px,4vw,24px);background:#18171b;color:#f4e6cf;border:1px solid #a5814b;border-radius:5px}
+#abbeyOptionsPanel::backdrop{background:#0a0b10aa}
+#abbeyOptionsPanel h2{font:500 27px Georgia;margin:0}
+#abbeyOptionsNote strong{color:#ffe2a2}
+.abbey-option-check{display:flex;align-items:center;gap:8px}
+.abbey-option-check input{inline-size:auto;margin:0;accent-color:#d2ad6b}
+.abbey-option-hint{font-size:12px;margin:4px 0 10px}
+#abbeyMotionSystem{color:#e9bd78}
+#abbeyOptionsReset{margin-block-start:8px;background:#18171b;color:#dec9a5}
+#abbeyOptionsResetStatus{margin-block-end:0}
+#abbeyOptionsResetStatus:empty{margin:0}
+
+/* Only the local scene enters fullscreen. Reserve a footer so the exit is not under HUD alerts. */
+#abbeyFullscreen{padding:6px 10px;margin:8px 0 0;font-size:12px}
+#abbeyFullscreenStatus:empty{display:none}
+#stage:fullscreen{width:100%;height:100%;max-width:none;max-height:none}
+#abbeyFullscreenExit{position:absolute;z-index:2;right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));margin:0;inline-size:auto;min-block-size:44px;padding:6px 12px;background:#151318;color:#ffebc6;border-color:#bf9d62;font-size:12px}
+#stage:fullscreen :is(#viewDanger,#viewNotice,#viewRole){bottom:calc(max(10px,env(safe-area-inset-bottom)) + 50px)}
+@media(max-height:760px){
+  #stage:fullscreen #viewHud:has(#viewDanger[data-combat-alert]) #viewGrimoire:not([hidden]){bottom:calc(max(10px,env(safe-area-inset-bottom)) + 50px)}
+}
+
+/* A confirmed health loss shades only the outer scene, beneath the HUD. */
+#abbeyImpactShade{display:none;position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 63%,#210a0f 100%)}
+#stage[data-abbey-impact][data-view=first-person]:not([data-reduced-motion]):not([data-graphics=paused]) #abbeyImpactShade{display:block;animation:abbeyImpact 420ms ease-out both}
+@keyframes abbeyImpact{0%{opacity:0}20%{opacity:.58}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#stage[data-view] #abbeyImpactShade{display:none!important}}
+#viewImpactText{display:block;margin-top:4px;color:#ffdcc2;letter-spacing:normal;font-weight:650}
+#viewImpactText:empty{display:none}
+#abbeyImpactStatus{position:absolute;z-index:1;inline-size:1px;block-size:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#stage:not([data-view=first-person]) #abbeyImpactStatus:not(:empty),
+#stage[data-graphics=paused] #abbeyImpactStatus:not(:empty){inset:auto auto 12px 10px;inline-size:auto;block-size:auto;overflow:visible;clip-path:none;white-space:normal;background:#14171fee;border:1px solid #bb9164;color:#ffdcc2;font-size:.87rem;padding:5px 8px}
+
+#sfxStatus{margin:5px 0 0;color:#f3dfbb;font-size:.79rem;line-height:1.45}
+#sfxStatus:empty{margin:0}
+
+#abbeyLobbyVoice:empty{display:none}
 
 .station{border:1px solid #68574370;background:#15171c;padding:clamp(16px,4vw,36px)}h2{font:500 clamp(32px,5vw,60px)/1 Georgia;margin:10px 0}button[aria-pressed=true]{border-color:#d4ab67;background:#453420}#metrics,#controls,#order{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));margin-top:18px}#metrics output{display:block;border:1px solid #68574370;padding:9px 12px;min-height:43px;background:#11151bdd}#metrics small{color:#d4b37c;letter-spacing:.04em}#feedback{min-height:1.3em;color:#f0bf82}#journal{line-height:1.65;color:#e1c28b}
 </style></head>

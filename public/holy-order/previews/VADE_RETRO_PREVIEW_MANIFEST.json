@@ -42,31 +42,31 @@
     },
     {
       "file": "VADE_RETRO_0.8.0B_Banco_de_clases.html",
-      "bytes": 20743,
-      "sha256": "eec7119584535f5a4cca0890f432163cafba495abd7d5010fc76ebc07f32267a"
+      "bytes": 28564,
+      "sha256": "0e9028a2e0242b511b0af6030d434724ee763bffd680ef39af6ed8b81a52434d"
     },
     {
       "file": "VADE_RETRO_0.8.0E_Abadia_del_Silencio.html",
-      "bytes": 571177,
-      "sha256": "cf8bfc97b0a9fce426e6397b48f81e13be94d50e46654b513865ebc9831e4733",
+      "bytes": 653248,
+      "sha256": "16f6013f73b418cbfdc205e463d277f607138eb2dbeaa722cbc7196daa8aafec",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {
       "file": "VADE_RETRO_0.8.0L_Galeria_Orden.html",
-      "bytes": 505401,
-      "sha256": "1dab3323af6841688da1eb4014da3d3c2ab2e4bcf4e0f5bc7ea497c8849eb3e0",
+      "bytes": 535700,
+      "sha256": "c8e5d9ca1dad25a5fcff8565cea68e3713f4bf4ae053b0156aa2fe1030c6fb7f",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {
       "file": "VADE_RETRO_P1_Prototipo_Hospital.html",
-      "bytes": 568209,
-      "sha256": "7e35dcb263c4acefa142cba71ae0a900e18239cc9ab26a57032bbebf3f9f71f0",
+      "bytes": 626578,
+      "sha256": "903a7fdd329775c0fbbb36132816d42ac0da751a3876b35bf90d885ca16046fa",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {
       "file": "VADE_RETRO_P1_Prototipo_Mansion.html",
-      "bytes": 569069,
-      "sha256": "4e057ebdf68c56d3135c464bc34bba7e7add533424800aac394b827f3c60c888",
+      "bytes": 627446,
+      "sha256": "e5bac4725d183b8919102ab6d4b03ee83961bc4659d87e5b5d11d2247fe46d59",
       "embeddedNotice": "THREE-LICENSE.txt"
     }
   ]
