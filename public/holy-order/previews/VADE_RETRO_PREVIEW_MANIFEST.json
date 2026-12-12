@@ -8,7 +8,7 @@
     "hospital": "experimental_only",
     "mansion": "experimental_only"
   },
-  "sourceDependencyLockSHA256": "ce5572fc180e27414e9efbd38d38b9a71a4cbcbc0263fde2ed8875813c32d910",
+  "sourceDependencyLockSHA256": "f46f8f72f0022be5f819a99805da029d778e2914816a33f3e2e26adbacf7f626",
   "bundledNotices": [
     {
       "name": "three",
@@ -42,31 +42,143 @@
     },
     {
       "file": "VADE_RETRO_0.8.0B_Banco_de_clases.html",
-      "bytes": 28564,
-      "sha256": "0e9028a2e0242b511b0af6030d434724ee763bffd680ef39af6ed8b81a52434d"
+      "bytes": 28648,
+      "sha256": "27f59e60242a80ea0282a282fbff163f015ac784891a3e30dc07346f24289f91"
     },
     {
       "file": "VADE_RETRO_0.8.0E_Abadia_del_Silencio.html",
-      "bytes": 653248,
-      "sha256": "16f6013f73b418cbfdc205e463d277f607138eb2dbeaa722cbc7196daa8aafec",
-      "embeddedNotice": "THREE-LICENSE.txt"
+      "bytes": 1375232,
+      "sha256": "93c4974633ae4791306923ec74f2be4deef5b773156d4ebbb82315de3f73bb30",
+      "embeddedNotice": "THREE-LICENSE.txt",
+      "embeddedAudio": [
+        {
+          "file": "omen-chain-1.ogg",
+          "bytes": 11597,
+          "sha256": "a779a2a80b3f6c980ea1b7a8e8ae9c170d256ffa8c3007e8c42bb1cc41f19b41",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-chain-2.ogg",
+          "bytes": 16297,
+          "sha256": "0dd0a1aa4ab93be661c3a800b1f672bca7d1bfaf148ef2a044f49e413cea1404",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-breath-1.ogg",
+          "bytes": 10185,
+          "sha256": "8c17e8f853695fd1f769f47b3a0e9f083d37ddce57e3286ebfa76462f89586e5",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-breath-2.ogg",
+          "bytes": 10592,
+          "sha256": "6b4469406f2a2f68a7538df8cc8f2599d77a1e71b407e48bcfcabb87f67e56db",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-murmur-1.ogg",
+          "bytes": 14480,
+          "sha256": "dff28ce0a3a9b4589226863e9ae856103602368fd555e56736736cb077b42417",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-murmur-2.ogg",
+          "bytes": 14211,
+          "sha256": "5fc7b237fbbfe9806215a188aa88ffe548effeb83ef00c6752cf6f9473b81083",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-knock-1.ogg",
+          "bytes": 5551,
+          "sha256": "f102500f29a82653b33a8a97895c03c1f2099c7f217058e7578ada467a07440e",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "omen-knock-2.ogg",
+          "bytes": 4650,
+          "sha256": "8527bfb730f59480a2cf88d21586275de21145c380c1e42a7ae063ee969db5e7",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "stone-step-1.ogg",
+          "bytes": 9715,
+          "sha256": "33c9bef5e8aeb1069455699a34a0c5e1ef1787fd3f61594b0859d7e6bb9f9dec",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "stone-step-2.ogg",
+          "bytes": 10531,
+          "sha256": "f05396c807eb8eaecffb2a1ead611ec971c5a7914d1d081c91d7796e852692a2",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "stone-step-3.ogg",
+          "bytes": 14136,
+          "sha256": "9817cc93897ed1de5da87675b26be4196bfda3daa6f1de9dc4398a68d250cdb9",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "abbey-cistern-bed.ogg",
+          "bytes": 402550,
+          "sha256": "71f4945849156099c45c6cc9b995a397b6c126b48109c5a6a652d8b3c2c129f5",
+          "license": "CC0-1.0"
+        }
+      ]
     },
     {
       "file": "VADE_RETRO_0.8.0L_Galeria_Orden.html",
-      "bytes": 535700,
-      "sha256": "c8e5d9ca1dad25a5fcff8565cea68e3713f4bf4ae053b0156aa2fe1030c6fb7f",
+      "bytes": 540087,
+      "sha256": "d9cd68dfbada29ab7e91df60a79113396f0096a14ea1ac4d53fc04d97f5a8288",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {
+      "file": "VADE_RETRO_Abadia_Practica_Cripta.html",
+      "bytes": 786682,
+      "sha256": "fbebf61fcad68c8e0532a3995bcd4e317bf94eaacc6ca7538d32d3c3822fc5dc",
+      "embeddedNotice": "THREE-LICENSE.txt",
+      "embeddedAudio": [
+        {
+          "file": "stone-step-1.ogg",
+          "bytes": 9715,
+          "sha256": "33c9bef5e8aeb1069455699a34a0c5e1ef1787fd3f61594b0859d7e6bb9f9dec",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "stone-step-2.ogg",
+          "bytes": 10531,
+          "sha256": "f05396c807eb8eaecffb2a1ead611ec971c5a7914d1d081c91d7796e852692a2",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "stone-step-3.ogg",
+          "bytes": 14136,
+          "sha256": "9817cc93897ed1de5da87675b26be4196bfda3daa6f1de9dc4398a68d250cdb9",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "devourer-breath-1.ogg",
+          "bytes": 11196,
+          "sha256": "71e1a05888e6b09c95bb7007b209d1f6f30c8db2782cc3d6a984ce6cc0b860e0",
+          "license": "CC0-1.0"
+        },
+        {
+          "file": "devourer-breath-2.ogg",
+          "bytes": 11060,
+          "sha256": "da2bf82933375892c75fab93afa3f88cc471ac521237bf24921e1d2f983a7344",
+          "license": "CC0-1.0"
+        }
+      ]
+    },
+    {
       "file": "VADE_RETRO_P1_Prototipo_Hospital.html",
-      "bytes": 626578,
-      "sha256": "903a7fdd329775c0fbbb36132816d42ac0da751a3876b35bf90d885ca16046fa",
+      "bytes": 630929,
+      "sha256": "cc156ea2b04ee6335faf47a2a10b6f5de5f3b76d1c93b40221222f87bbb5634c",
       "embeddedNotice": "THREE-LICENSE.txt"
     },
     {
       "file": "VADE_RETRO_P1_Prototipo_Mansion.html",
-      "bytes": 627446,
-      "sha256": "e5bac4725d183b8919102ab6d4b03ee83961bc4659d87e5b5d11d2247fe46d59",
+      "bytes": 631782,
+      "sha256": "ef843de31cfe93a3c26179a9279b26eba5741daff2338e0004fb1ee680b0e794",
       "embeddedNotice": "THREE-LICENSE.txt"
     }
   ]

@@ -1,0 +1,34 @@
+[
+  {
+    "file": "devourer-breath-1.ogg",
+    "archive": "animal_eating_breathing.wav",
+    "archiveSHA256": "c51744bc5996a98347d917ee747277bf8c6f88cf46963dd5dcb05196958a3ca8",
+    "member": "animal_eating_breathing.wav",
+    "memberSHA256": "c51744bc5996a98347d917ee747277bf8c6f88cf46963dd5dcb05196958a3ca8",
+    "start": 0.12,
+    "length": 0.97,
+    "filters": "pan=mono|c0=.5*c0+.5*c1,highpass=f=115,lowpass=f=2200,afade=t=in:d=0.1,afade=t=out:st=0.7600:d=0.21",
+    "gainDB": -0.75006,
+    "duration": 0.966,
+    "peakDBFS": -4.17,
+    "rmsDBFS": -22.97,
+    "bytes": 11196,
+    "sha256": "71e1a05888e6b09c95bb7007b209d1f6f30c8db2782cc3d6a984ce6cc0b860e0"
+  },
+  {
+    "file": "devourer-breath-2.ogg",
+    "archive": "animal_eating_breathing.wav",
+    "archiveSHA256": "c51744bc5996a98347d917ee747277bf8c6f88cf46963dd5dcb05196958a3ca8",
+    "member": "animal_eating_breathing.wav",
+    "memberSHA256": "c51744bc5996a98347d917ee747277bf8c6f88cf46963dd5dcb05196958a3ca8",
+    "start": 3.8,
+    "length": 0.93,
+    "filters": "pan=mono|c0=.5*c0+.5*c1,highpass=f=115,lowpass=f=2050,afade=t=in:d=0.12,afade=t=out:st=0.7300:d=0.2",
+    "gainDB": -1.69569,
+    "duration": 0.926,
+    "peakDBFS": -4.58,
+    "rmsDBFS": -24.21,
+    "bytes": 11060,
+    "sha256": "da2bf82933375892c75fab93afa3f88cc471ac521237bf24921e1d2f983a7344"
+  }
+]

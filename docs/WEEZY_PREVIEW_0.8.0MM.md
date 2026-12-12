@@ -1,0 +1,3 @@
+# MM — revisión web autorizada, 11/12/2026
+
+NO-GO beta; publicación de siete HTML originales solamente. Se conserva KQ para A/B y v0.7.2 sin cambios. No se habilita servidor, Access, voz ni costos. ZIP fuentes, jugable, resumen, control y roadmap respaldados en Drive: https://drive.google.com/drive/folders/1soOMrqOnxcYX_m49E8-J7NPXvPcTHpEs . Evidencias.zip no recibido. Manifest conserva alcance privado local y NO_GO, el preview web no tiene control de acceso. URL https://vaderetro.nickuz.workers.dev/holy-order/ . Rollback al commit 177f5dc59dcd95c63fb01625b96b237b24418533 únicamente de preview. SHA de origen Weezy 11b321f4ef75d71f27b223d13ae6a3c4ec1b7012; no corresponde al historial de main. No se declara beta ni despliegue confirmado.
